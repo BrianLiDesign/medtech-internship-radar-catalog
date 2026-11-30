@@ -1,9 +1,8 @@
 {
-  "last_sweep": "2026-11-29",
-  "updated_count": 25,
+  "last_sweep": "2026-11-30",
+  "updated_count": 23,
   "failed_scrapers": [
-    "Medtronic",
-    "Smith+Nephew"
+    "Medtronic"
   ],
   "archived_count": 170
 }
