@@ -4541,5 +4541,30 @@
     "last_miss_on": "2026-12-10",
     "closed_at": "2026-12-10",
     "close_reason": "consecutive_misses"
+  },
+  {
+    "id": "1cd61f03-69ed-5ac9-b2ee-f782da2e647f",
+    "company": "Abbott",
+    "title": "CRM Clinical Field Intern - Summer 2027",
+    "apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/CRM-Clinical-Field-Intern---Summer-2027_31160750/apply",
+    "season": "summer-2027",
+    "role_family": "Other STEM",
+    "location": "Abbott Park, Illinois, United States",
+    "degree": "unspecified",
+    "row_kind": "posting",
+    "source": "scrape",
+    "first_seen": "2026-09-11",
+    "last_seen": "2026-12-09",
+    "work_auth": "unspecified",
+    "eligibility": "open",
+    "miss_count": 2,
+    "canonical_apply_url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/CRM-Clinical-Field-Intern---Summer-2027_31160750/apply",
+    "ats": "phenom",
+    "short_description": "Business Support",
+    "req_id": "31160750",
+    "posted_at": "2026-09-03",
+    "last_miss_on": "2026-12-11",
+    "closed_at": "2026-12-11",
+    "close_reason": "consecutive_misses"
   }
 ]
