@@ -19,12 +19,12 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 
 | Company | Role | Location | Degree | Apply | Age |
 | --- | --- | --- | --- | --- | --- |
-| Boston Scientific | Electrophysiology R&D Engineering Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813639456) | 1d |
-| Boston Scientific | Electrophysiology R&D Engineering Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813686577) | 1d |
+| Boston Scientific | Electrophysiology R&D Engineering Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813639456) | 2d |
+| Boston Scientific | Electrophysiology R&D Engineering Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813686577) | 2d |
 | Intuitive | AI Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000158312151) | 1mo |
-| Intuitive | Clinical Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000161532709) | 29d |
-| Intuitive | Learning Experience Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000162406479) | 24d |
-| STERIS | R&D Engineering Co-op - Summer 2027 | Vernon Hills, Illinois, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56663&jobPipeline=PhenomCareerSite) | 8d |
+| Intuitive | Clinical Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000161532709) | 1mo |
+| Intuitive | Learning Experience Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000162406479) | 25d |
+| STERIS | R&D Engineering Co-op - Summer 2027 | Vernon Hills, Illinois, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56663&jobPipeline=PhenomCareerSite) | 9d |
 
 ## Mechanical/robotics
 
@@ -32,30 +32,30 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 | --- | --- | --- | --- | --- | --- |
 | Intuitive | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000147092239) | 3mo |
 | Intuitive | Mechanical Engineering Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000147091674) | 3mo |
-| Intuitive | Mechanical Engineering Intern – Intuitive Foundation | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000166040699) | 4d |
-| STERIS | Mechanical Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57264&jobPipeline=PhenomCareerSite) | 24d |
+| Intuitive | Mechanical Engineering Intern – Intuitive Foundation | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000166040699) | 5d |
+| STERIS | Mechanical Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57264&jobPipeline=PhenomCareerSite) | 25d |
 
 ## Data/ML
 
 | Company | Role | Location | Degree | Apply | Age |
 | --- | --- | --- | --- | --- | --- |
-| Boston Scientific | R&D Research Data Science Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813968810) | 5d |
-| Intuitive | AI/ML Engineer Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000164381059) | 12d |
+| Boston Scientific | R&D Research Data Science Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813968810) | 6d |
+| Intuitive | AI/ML Engineer Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000164381059) | 13d |
 
 ## Quality/manufacturing
 
 | Company | Role | Location | Degree | Apply | Age |
 | --- | --- | --- | --- | --- | --- |
-| Intuitive | Manufacturing Engineering Intern | Blacksburg, VA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000166016920) | 4d |
-| Philips | Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027 | Plymouth, Minnesota, United States, Minnesota, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341/apply?source=Philips_Career_Site) | 12d |
-| STERIS | Manufacturing Engineer Intern - Summer 2027 | Plymouth, Minnesota, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57474&jobPipeline=PhenomCareerSite) | 11d |
-| STERIS | Manufacturing Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57468&jobPipeline=PhenomCareerSite) | 12d |
+| Intuitive | Manufacturing Engineering Intern | Blacksburg, VA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000166016920) | 5d |
+| Philips | Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027 | Plymouth, Minnesota, United States, Minnesota, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341/apply?source=Philips_Career_Site) | 13d |
+| STERIS | Manufacturing Engineer Intern - Summer 2027 | Plymouth, Minnesota, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57474&jobPipeline=PhenomCareerSite) | 12d |
+| STERIS | Manufacturing Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57468&jobPipeline=PhenomCareerSite) | 13d |
 
 ## Other STEM
 
 | Company | Role | Location | Degree | Apply | Age |
 | --- | --- | --- | --- | --- | --- |
-| Abbott | 2027 IT Cancer Diagnostics Intern | Madison, Wisconsin, United States | BS/MS | [![Apply](assets/apply.svg)](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-IT-Cancer-Diagnostics-Intern_31162235/apply) | 23d |
+| Abbott | 2027 IT Cancer Diagnostics Intern | Madison, Wisconsin, United States | BS/MS | [![Apply](assets/apply.svg)](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-IT-Cancer-Diagnostics-Intern_31162235/apply) | 24d |
 | Alcon | Early Careers internships | Fort Worth, TX | BS/MS | [![Apply](assets/apply.svg)](https://www.alcon.com/careers/early-careers/) | — |
 | Align | Summer Internship Program | Tempe, AZ | BS/MS | [![Apply](assets/apply.svg)](https://jobs.aligntech.com/careers) | — |
 | Arthrex | Internships | Naples, FL | BS/MS | [![Apply](assets/apply.svg)](https://careers.arthrex.com/NorthAmerica/content/Arthrex-Internships/?locale=en_US) | — |
@@ -72,14 +72,14 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 | Inspire Medical | Internship Program | Minneapolis, MN | BS/MS | [![Apply](assets/apply.svg)](https://www.inspiresleep.com/en-us/careers/internships/) | — |
 | Insulet | Student opportunities | Acton, MA | BS/MS | [![Apply](assets/apply.svg)](https://www.insulet.com/working-at-insulet/students-and-early-careers) | — |
 | Integra LifeSciences | Early Talent internships | Princeton, NJ | BS/MS | [![Apply](assets/apply.svg)](https://www.integralife.com/careers/career-areas/early-talent-student-opportunities) | — |
-| Intuitive | Computer Vision Engineering Intern | Remote (US) | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000165830379) | 5d |
+| Intuitive | Computer Vision Engineering Intern | Remote (US) | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000165830379) | 6d |
 | J&J MedTech | Early career internships | New Brunswick, NJ | BS/MS | [![Apply](assets/apply.svg)](https://www.careers.jnj.com/en/early-career-programs/internships/) | — |
 | Medtronic | University internships | Minneapolis, MN | BS/MS | [![Apply](assets/apply.svg)](https://www.medtronic.com/en-us/our-company/careers/early-careers.html) | — |
 | Olympus | Current Students internships | Center Valley, PA | BS/MS | [![Apply](assets/apply.svg)](https://www.olympusamerica.com/careers/current-students) | — |
 | Penumbra | Internships | Alameda, CA | BS/MS | [![Apply](assets/apply.svg)](https://jobs.lever.co/penumbrainc) | — |
 | ResMed | Early careers internships | San Diego, CA | BS/MS | [![Apply](assets/apply.svg)](https://careers.resmed.com/careers/early-careers/) | — |
 | STERIS | Chemistry Intern - Summer 2027 | Plymouth, Minnesota, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56776&jobPipeline=PhenomCareerSite) | 1mo |
-| STERIS | Engineering Co-op - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56186&jobPipeline=PhenomCareerSite) | 11d |
+| STERIS | Engineering Co-op - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56186&jobPipeline=PhenomCareerSite) | 12d |
 | STERIS | Intern, Asset Management | Birmingham, Alabama, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57192&jobPipeline=PhenomCareerSite) | 1mo |
 | STERIS | Intern, Mobile Solutions | Birmingham, Alabama, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57191&jobPipeline=PhenomCareerSite) | 1mo |
 | Siemens Healthineers | SkillBridge Intern - Medical Imaging Service Engineer, Nationwide Opportunities | Dallas, Texas, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/DAL-A/SkillBridge-Intern---Medical-Imaging-Service-Engineer--Nationwide-Opportunities_R-30018/apply) | 4mo |
@@ -95,7 +95,7 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 
 | Last sweep | Updated this sweep | Failed scrapers | Archived |
 | --- | --- | --- | --- |
-| 2026-12-12 | 26 | Medtronic, Smith+Nephew | 190 |
+| 2026-12-13 | 25 | Medtronic | 190 |
 
 Closed listings for this season: [README-Inactive.md](README-Inactive.md).
 
