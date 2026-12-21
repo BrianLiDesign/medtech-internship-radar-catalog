@@ -1,8 +1,9 @@
 {
-  "last_sweep": "2026-12-20",
+  "last_sweep": "2026-12-21",
   "updated_count": 26,
   "failed_scrapers": [
+    "Baxter",
     "Medtronic"
   ],
-  "archived_count": 196
+  "archived_count": 197
 }
