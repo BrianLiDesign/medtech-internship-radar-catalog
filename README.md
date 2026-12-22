@@ -4,7 +4,7 @@ US STEM internships and summer-shaped co-ops at flagship medical device and diab
 
 ## Browse by role
 
-[Software](#software) (3) · [BME/R&D](#bmerd) (5) · [Mechanical/robotics](#mechanicalrobotics) (3) · [Data/ML](#dataml) (1) · [Quality/manufacturing](#qualitymanufacturing) (4) · [Other STEM](#other-stem) (34)
+[Software](#software) (3) · [BME/R&D](#bmerd) (6) · [Mechanical/robotics](#mechanicalrobotics) (4) · [Data/ML](#dataml) (1) · [Quality/manufacturing](#qualitymanufacturing) (4) · [Other STEM](#other-stem) (34)
 
 All listings newest first: [README-Newest.md](README-Newest.md).
 
@@ -12,9 +12,9 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 
 | Company | Role | Location | Degree | Apply | Age |
 | --- | --- | --- | --- | --- | --- |
-| Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000167342199) | 5d |
-| Intuitive | Software Engineering Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000167742699) | 4d |
-| Teleflex | Software Engineering Intern (Summer 2027) | Morrisville, NC, US | BS/MS | [![Apply](assets/apply.svg)](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-%28Summer-2027%29-NC-27560/1459727500/) | 3d |
+| Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000167342199) | 6d |
+| Intuitive | Software Engineering Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000167742699) | 5d |
+| Teleflex | Software Engineering Intern (Summer 2027) | Morrisville, NC, US | BS/MS | [![Apply](assets/apply.svg)](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-%28Summer-2027%29-NC-27560/1459727500/) | 4d |
 
 ## BME/R&D
 
@@ -23,8 +23,9 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 | Intuitive | AI Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000158312151) | 1mo |
 | Intuitive | Clinical Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000161532709) | 1mo |
 | Intuitive | Learning Experience Research Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000162406479) | 1mo |
-| Philips | Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027 | San Diego, California, United States, California, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---R-D-NPI-Intern--Disposables---San-Diego--CA---2027_590830/apply?source=Philips_Career_Site) | 6d |
-| STERIS | R&D Engineering Co-op - Summer 2027 | Vernon Hills, Illinois, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56663&jobPipeline=PhenomCareerSite) | 17d |
+| Philips | Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027 | San Diego, California, United States, California, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---R-D-NPI-Intern--Disposables---San-Diego--CA---2027_590830/apply?source=Philips_Career_Site) | 7d |
+| STERIS | R&D Engineering Co-op - Summer 2027 | Vernon Hills, Illinois, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56663&jobPipeline=PhenomCareerSite) | 18d |
+| Stryker | R&D Engineering Intern | Tempe, AZ 85280, United States | BS/MS | [![Apply](assets/apply.svg)](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842) | 18d |
 
 ## Mechanical/robotics
 
@@ -33,21 +34,22 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 | Intuitive | Manufacturing/Equipment/Supplier Engineering Intern (Mechanical or Biomedical Engineering Majors) | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000147092239) | 3mo |
 | Intuitive | Mechanical Engineering Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000147091674) | 3mo |
 | STERIS | Mechanical Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57264&jobPipeline=PhenomCareerSite) | 1mo |
+| STERIS | Mechanical Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56662&jobPipeline=PhenomCareerSite) | 1d |
 
 ## Data/ML
 
 | Company | Role | Location | Degree | Apply | Age |
 | --- | --- | --- | --- | --- | --- |
-| Boston Scientific | R&D Research Data Science Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813968810) | 5d |
+| Boston Scientific | R&D Research Data Science Intern | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813968810) | 6d |
 
 ## Quality/manufacturing
 
 | Company | Role | Location | Degree | Apply | Age |
 | --- | --- | --- | --- | --- | --- |
-| Philips | Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027 | Plymouth, Minnesota, United States, Minnesota, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341/apply?source=Philips_Career_Site) | 12d |
-| STERIS | Manufacturing Engineer Intern - Summer 2027 | Plymouth, Minnesota, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57474&jobPipeline=PhenomCareerSite) | 20d |
-| STERIS | Manufacturing Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57468&jobPipeline=PhenomCareerSite) | 21d |
-| Stryker | R&D Operations Intern | Salt Lake City, UT 84044, United States | BS/MS | [![Apply](assets/apply.svg)](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Salt-Lake-City-Utah/R-D-Operations-Intern_R572768) | 2d |
+| Philips | Co-op - Advanced Manufacturing Engineer - Plymouth, MN - Summer 2027 | Plymouth, Minnesota, United States, Minnesota, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Co-op---Advanced-Manufacturing-Engineer---Plymouth--MN---Summer-2027_596341/apply?source=Philips_Career_Site) | 13d |
+| STERIS | Manufacturing Engineer Intern - Summer 2027 | Plymouth, Minnesota, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57474&jobPipeline=PhenomCareerSite) | 21d |
+| STERIS | Manufacturing Engineering Intern - Summer 2027 | Mentor, Ohio, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57468&jobPipeline=PhenomCareerSite) | 22d |
+| Stryker | R&D Operations Intern | Salt Lake City, UT 84044, United States | BS/MS | [![Apply](assets/apply.svg)](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Salt-Lake-City-Utah/R-D-Operations-Intern_R572768) | 3d |
 
 ## Other STEM
 
@@ -60,7 +62,7 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 | BD | Early Talent internships | Franklin Lakes, NJ | BS/MS | [![Apply](assets/apply.svg)](https://jobs.bd.com/en/early-talent) | — |
 | Baxter | Internships and co-ops | Deerfield, IL | BS/MS | [![Apply](assets/apply.svg)](https://jobs.baxter.com/en/category/intern-jobs/152/83228/1) | — |
 | Biotronik | Students internships | Lake Oswego, OR | BS/MS | [![Apply](assets/apply.svg)](https://www.biotronik.com/en-us/careers/career-levels/students) | — |
-| Boston Scientific | Supplier Engineering Internship | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813620654) | 6d |
+| Boston Scientific | Supplier Engineering Internship | United States | BS/MS | [![Apply](assets/apply.svg)](https://bostonscientific.eightfold.ai/careers/job/563602813620654) | 7d |
 | CONMED | Internship Program | Largo, FL | BS/MS | [![Apply](assets/apply.svg)](https://careers.conmed.com/internships) | — |
 | CooperCompanies | Global Internship Program | San Ramon, CA | BS/MS | [![Apply](assets/apply.svg)](https://www.coopercos.com/global-internship-program/) | — |
 | Dexcom | Summer Internship Program | San Diego, CA | BS/MS | [![Apply](assets/apply.svg)](https://careers.dexcom.com/careers/internship) | — |
@@ -71,14 +73,14 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 | Inspire Medical | Internship Program | Minneapolis, MN | BS/MS | [![Apply](assets/apply.svg)](https://www.inspiresleep.com/en-us/careers/internships/) | — |
 | Insulet | Student opportunities | Acton, MA | BS/MS | [![Apply](assets/apply.svg)](https://www.insulet.com/working-at-insulet/students-and-early-careers) | — |
 | Integra LifeSciences | Early Talent internships | Princeton, NJ | BS/MS | [![Apply](assets/apply.svg)](https://www.integralife.com/careers/career-areas/early-talent-student-opportunities) | — |
-| Intuitive | Computer Vision Engineering Intern | Remote (US) | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000165830379) | 14d |
-| Intuitive | Medical Device Biological Safety, Sterilization and Reprocessing Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000167741019) | 4d |
+| Intuitive | Computer Vision Engineering Intern | Remote (US) | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000165830379) | 15d |
+| Intuitive | Medical Device Biological Safety, Sterilization and Reprocessing Intern | Sunnyvale, CA, United States | BS/MS | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Intuitive/744000167741019) | 5d |
 | J&J MedTech | Early career internships | New Brunswick, NJ | BS/MS | [![Apply](assets/apply.svg)](https://www.careers.jnj.com/en/early-career-programs/internships/) | — |
 | Medtronic | University internships | Minneapolis, MN | BS/MS | [![Apply](assets/apply.svg)](https://www.medtronic.com/en-us/our-company/careers/early-careers.html) | — |
 | Olympus | Current Students internships | Center Valley, PA | BS/MS | [![Apply](assets/apply.svg)](https://www.olympusamerica.com/careers/current-students) | — |
 | Penumbra | Internships | Alameda, CA | BS/MS | [![Apply](assets/apply.svg)](https://jobs.lever.co/penumbrainc) | — |
-| Philips | Intern - Regulatory Affairs - Minneapolis, MN – Summer 2027 | Plymouth, Minnesota, United States, Minnesota, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Regulatory-Affairs---Minneapolis--MN---Summer-2027_592496/apply?source=Philips_Career_Site) | 7d |
-| Philips | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Bothell, Washington, United States, Washington, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---Ultrasound-Acoustics-Engineering---Bothell--WA---Summer-2027_596983/apply?source=Philips_Career_Site) | 12d |
+| Philips | Intern - Regulatory Affairs - Minneapolis, MN – Summer 2027 | Plymouth, Minnesota, United States, Minnesota, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Regulatory-Affairs---Minneapolis--MN---Summer-2027_592496/apply?source=Philips_Career_Site) | 8d |
+| Philips | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Bothell, Washington, United States, Washington, United States of America | BS/MS | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---Ultrasound-Acoustics-Engineering---Bothell--WA---Summer-2027_596983/apply?source=Philips_Career_Site) | 13d |
 | ResMed | Early careers internships | San Diego, CA | BS/MS | [![Apply](assets/apply.svg)](https://careers.resmed.com/careers/early-careers/) | — |
 | STERIS | Chemistry Intern - Summer 2027 | Plymouth, Minnesota, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56776&jobPipeline=PhenomCareerSite) | 1mo |
 | STERIS | Intern, Asset Management | Birmingham, Alabama, United States | BS/MS | [![Apply](assets/apply.svg)](https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=57192&jobPipeline=PhenomCareerSite) | 1mo |
@@ -90,11 +92,11 @@ All listings newest first: [README-Newest.md](README-Newest.md).
 
 ## Catalog stats
 
-**50** active listings for `summer-2027`.
+**52** active listings for `summer-2027`.
 
 | Last sweep | Updated this sweep | Failed scrapers | Archived |
 | --- | --- | --- | --- |
-| 2026-12-21 | 26 | Baxter, Medtronic | 197 |
+| 2026-12-22 | 26 | Medtronic | 195 |
 
 Closed listings for this season: [README-Inactive.md](README-Inactive.md).
 
