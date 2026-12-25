@@ -4841,5 +4841,30 @@
     "last_miss_on": "2026-12-24",
     "closed_at": "2026-12-24",
     "close_reason": "consecutive_misses"
+  },
+  {
+    "id": "75a27cb0-26f5-527e-9b9e-94f7cdc6e021",
+    "company": "STERIS",
+    "title": "R&D Engineering Co-op - Summer 2027",
+    "apply_url": "https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56663&jobPipeline=PhenomCareerSite",
+    "season": "summer-2027",
+    "role_family": "BME/R&D",
+    "location": "Vernon Hills, Illinois, United States",
+    "degree": "unspecified",
+    "row_kind": "posting",
+    "source": "scrape",
+    "first_seen": "2026-10-19",
+    "last_seen": "2026-12-23",
+    "work_auth": "unspecified",
+    "eligibility": "open",
+    "miss_count": 2,
+    "canonical_apply_url": "https://career4.successfactors.com/careers?company=steriscorpP&lang=en_US&career_ns=job_application&career_job_req_id=56663&jobPipeline=PhenomCareerSite",
+    "ats": "phenom",
+    "short_description": "Intern",
+    "req_id": "56663",
+    "posted_at": "2026-12-04",
+    "last_miss_on": "2026-12-25",
+    "closed_at": "2026-12-25",
+    "close_reason": "consecutive_misses"
   }
 ]
